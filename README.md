@@ -2,6 +2,18 @@
 
 Independent educational implementations in Python and C++17.
 
+## Motivation
+
+I wanted to start with the simplest useful answer to a frontend question: can a CPU learn whether a branch is usually taken?
+
+## Problem Statement
+
+A single unexpected outcome can destabilize a one-bit predictor; finite tables also alias.
+
+## Project Objectives
+
+Explore PC-indexed two-bit counters and hysteresis.
+
 ## Architecture
 
 ```text
